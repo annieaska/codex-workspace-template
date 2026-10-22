@@ -22,6 +22,7 @@
 | --- | --- |
 | 生成或修改 HTML UI | `{{GUIDE_DIR}}/05_HTML_UI默认样式.md` |
 | 安装或排查 Skill、MCP | `{{GUIDE_DIR}}/02_Skill与MCP安装.md` |
+| 作图、剪辑、搜索分析该装什么 | `{{GUIDE_DIR}}/06_常用能力推荐.md` |
 | 长上下文、压缩、跨窗口、记忆 | `{{GUIDE_DIR}}/04_上下文管理与记忆架构.md` |
 | 开发流程（Superpowers） | `{{GUIDE_DIR}}/03_Superpowers使用指南.md` |
 

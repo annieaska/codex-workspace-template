@@ -50,6 +50,7 @@ git clone https://github.com/annieaska/codex-workspace-template ~/codex-workspac
 | [03_Superpowers使用指南](docs/03_Superpowers使用指南.md) | 开发工作流各阶段、怎么跟 AI 说话最有效、与全局规则如何配合 |
 | [04_上下文管理与记忆架构](docs/04_上下文管理与记忆架构.md) | 三层信息结构、PROJECT.md、跨窗口交接、记忆的真源与投影架构 |
 | [05_HTML_UI默认样式](docs/05_HTML_UI默认样式.md) | 生成 HTML 页面时的配色、字体、布局和窄屏规则 |
+| [06_常用能力推荐](docs/06_常用能力推荐.md) | 作图、剪辑（PR、剪映）、搜索分析推荐装哪些插件、Skill、MCP，以及怎么装 |
 
 ## 仓库结构
 
