@@ -1,0 +1,31 @@
+# 系统与编辑器
+.DS_Store
+*.swp
+
+# 记忆检索运行时（可由 07_记忆库 重建）
+.basic-memory/runtime/
+.basic-memory/projection/
+.basic-memory/.projection.staging/
+
+# 依赖与构建
+node_modules/
+.venv/
+__pycache__/
+dist/
+build/
+
+# 大文件与临时区
+99_临时/
+**/02_工作区/99_临时/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.zip
+*.dmg
+
+# 凭据
+.env
+.env.*
+*.pem
+*.key

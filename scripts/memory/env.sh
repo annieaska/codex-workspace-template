@@ -1,0 +1,11 @@
+# Basic Memory 运行环境：配置、索引都留在工作区 .basic-memory/ 内，不写入全局目录。
+BASE="{{WORKSPACE}}/.basic-memory"
+export BASIC_MEMORY_CONFIG_DIR="$BASE/runtime"
+export BASIC_MEMORY_HOME="$BASE/projection"
+export BASIC_MEMORY_MCP_PROJECT="workspace-memory"
+export BASIC_MEMORY_FORCE_LOCAL="true"
+export BASIC_MEMORY_EXPLICIT_ROUTING="true"
+export BASIC_MEMORY_AUTO_UPDATE="false"
+export BASIC_MEMORY_CLOUD_PROMO_OPT_OUT="true"
+export BASIC_MEMORY_ENSURE_FRONTMATTER_ON_SYNC="false"
+BM="{{BASIC_MEMORY}}"
