@@ -51,6 +51,7 @@ git clone https://github.com/annieaska/codex-workspace-template ~/codex-workspac
 | [04_上下文管理与记忆架构](docs/04_上下文管理与记忆架构.md) | 三层信息结构、PROJECT.md、跨窗口交接、记忆的真源与投影架构 |
 | [05_HTML_UI默认样式](docs/05_HTML_UI默认样式.md) | 生成 HTML 页面时的配色、字体、布局和窄屏规则 |
 | [06_常用能力推荐](docs/06_常用能力推荐.md) | 作图、剪辑（PR、剪映）、搜索分析推荐装哪些插件、Skill、MCP，以及怎么装 |
+| [07_省额度配置](docs/07_省额度配置.md) | 额度用得快时先查这里：推理强度、自动压缩、MCP 精简、Codex 与 Claude Code 配置示例 |
 
 ## 仓库结构
 
