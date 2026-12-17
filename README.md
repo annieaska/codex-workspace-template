@@ -27,6 +27,19 @@ git clone https://github.com/annieaska/codex-workspace-template ~/codex-workspac
 
 装完后，在 Codex 里打开 `~/codex-workspace` 这个文件夹，先发一句“介绍一下这个工作区的规则和目录”，确认它读到了规则。
 
+## 额度用得快？让 AI 自己诊断
+
+不需要先装这个模板。在 Codex（或 Claude Code）里新建一个会话，把下面这段发给它：
+
+```text
+我的 Codex 额度用得很快，请帮我诊断和优化：
+1. 把 https://github.com/annieaska/codex-workspace-template 克隆到 ~/codex-workspace-template（已存在就 git pull）；如果不能联网，告诉我，我手动下载
+2. 阅读其中的 docs/08_额度自诊断.md，严格按它的步骤和边界执行
+3. 先只读诊断，把建议按效果从大到小列给我；等我确认后再改
+```
+
+它会跑一个只读的用量统计脚本（只统计 token 数字，不读对话内容），查你的配置，然后给出改哪个文件、改成什么。
+
 ## setup.sh 做了什么
 
 | 步骤 | 内容 | 位置 |
@@ -51,7 +64,8 @@ git clone https://github.com/annieaska/codex-workspace-template ~/codex-workspac
 | [04_上下文管理与记忆架构](docs/04_上下文管理与记忆架构.md) | 三层信息结构、PROJECT.md、跨窗口交接、记忆的真源与投影架构 |
 | [05_HTML_UI默认样式](docs/05_HTML_UI默认样式.md) | 生成 HTML 页面时的配色、字体、布局和窄屏规则 |
 | [06_常用能力推荐](docs/06_常用能力推荐.md) | 作图、剪辑（PR、剪映）、搜索分析推荐装哪些插件、Skill、MCP，以及怎么装 |
-| [07_省额度配置](docs/07_省额度配置.md) | 额度用得快时先查这里：推理强度、自动压缩、MCP 精简、Codex 与 Claude Code 配置示例 |
+| [07_省额度配置](docs/07_省额度配置.md) | 额度用得快时先查这里：按岗位选模型、速度模式、哪些事放到 ChatGPT Instant（不计额度）、图片视频先定稿再生成、Codex 与 Claude Code 配置示例 |
+| [08_额度自诊断](docs/08_额度自诊断.md) | 给 AI 执行的流程：跑用量脚本、查配置、按效果排序给建议、确认后再改 |
 
 ## 仓库结构
 
@@ -65,6 +79,7 @@ git clone https://github.com/annieaska/codex-workspace-template ~/codex-workspac
 │   ├── workspace/            工作区 AGENTS.md、CLAUDE.md、.gitignore
 │   ├── memory/               记忆库 README 与笔记模板
 │   └── PROJECT.template.md   长任务状态模板
+├── scripts/codex_usage_diag.py  Codex 用量诊断（只读）
 └── scripts/memory/           记忆投影与同步脚本 → <工作区>/.basic-memory/
 ```
 
