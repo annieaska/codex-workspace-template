@@ -225,7 +225,7 @@ def flags(m, by_kind, by_model, total):
         f.append("长会话偏多：%d 个会话上下文过 60%%、%d 个触发压缩，建议一个任务一个新会话" % (m["上下文用到60%以上的会话数"], m["发生自动压缩的会话数"]))
     astra = sum(v for k, v in by_model.items() if "astra" in k.lower())
     if total and astra / total > 0.3:
-        f.append("Astra 占 %.0f%% token：Astra 单价是 Sol 的 4 倍、Luna 的 80 倍，日常任务按岗位改用 Terra/Sol/Luna（见 07_省额度配置）" % (100 * astra / total))
+        f.append("Astra 占 %.0f%% token：Astra 单价是 Sol 的 4 倍、Luna 的 80 倍，日常任务改用 Sol，纯文字批量整理用 Luna（见 07_省额度配置）" % (100 * astra / total))
     hi = sum(v for k, v in by_model.items() if k.endswith(("/ xhigh", "/ max", "/ ultra")))
     if total and hi / total > 0.3:
         f.append("xhigh 及以上推理档位占比 %.0f%%：按模型推荐档位起步（Astra 从 low、Sol 用客户端默认），难题再调高" % (100 * hi / total))

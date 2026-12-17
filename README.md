@@ -27,6 +27,21 @@ git clone https://github.com/annieaska/codex-workspace-template ~/codex-workspac
 
 装完后，在 Codex 里打开 `~/codex-workspace` 这个文件夹，先发一句“介绍一下这个工作区的规则和目录”，确认它读到了规则。
 
+## 非技术同事：两步省额度
+
+**第 1 步：让 Codex 优化你的设置（每人做一次）。** 在 Codex 里新建一个对话，把下面这段原样发给它，按它的提示回复“确认”；中间如果弹出权限确认，点允许：
+
+```text
+请帮我优化 Codex 的额度消耗：
+1. 把 https://github.com/annieaska/codex-workspace-template 克隆到 ~/codex-workspace-template（已存在就 git pull）；如果不能联网，告诉我，我手动下载
+2. 阅读其中的 docs/09_创意岗位一键优化.md，严格按它的步骤和边界执行
+3. 用简单的话告诉我要改什么，等我回复“确认”再改
+```
+
+做完后关掉 Codex 重新打开，把“下载”文件夹里的 `codex诊断_名字_日期.json` 发给负责人。
+
+**第 2 步：按 [10_创意岗位Codex使用方法](docs/10_创意岗位Codex使用方法.md) 使用 Codex**：选哪个模型、什么场景用、哪些事放到 ChatGPT Instant、怎么出图不浪费。
+
 ## 额度用得快？让 AI 自己诊断
 
 不需要先装这个模板。在 Codex（或 Claude Code）里新建一个会话，把下面这段发给它：
@@ -66,6 +81,8 @@ git clone https://github.com/annieaska/codex-workspace-template ~/codex-workspac
 | [06_常用能力推荐](docs/06_常用能力推荐.md) | 作图、剪辑（PR、剪映）、搜索分析推荐装哪些插件、Skill、MCP，以及怎么装 |
 | [07_省额度配置](docs/07_省额度配置.md) | 额度用得快时先查这里：按岗位选模型、速度模式、哪些事放到 ChatGPT Instant（不计额度）、图片视频先定稿再生成、Codex 与 Claude Code 配置示例 |
 | [08_额度自诊断](docs/08_额度自诊断.md) | 给 AI 执行的流程：跑用量脚本、查配置、按效果排序给建议、确认后再改 |
+| [09_创意岗位一键优化](docs/09_创意岗位一键优化.md) | 给 AI 执行：为设计、图片、视频、运营同事一次性设好模型和省额度规则 |
+| [10_创意岗位Codex使用方法](docs/10_创意岗位Codex使用方法.md) | 给同事看：每个模型的名字和使用场景、哪些事用 Instant、出图不浪费的做法 |
 
 ## 仓库结构
 
